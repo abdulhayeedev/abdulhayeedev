@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdul-hayee1"><img src="https://img.shields.io/badge/LinkedIn-abdul--hayee1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://v0-shopify-portfolio-page.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-visit-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://abdulhayee.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-visit-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Based_in-Manchester,_UK-f59e0b?style=for-the-badge" alt="Manchester, UK" />
 </p>
 
