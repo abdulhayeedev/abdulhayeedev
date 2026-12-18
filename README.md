@@ -1,51 +1,47 @@
-<img src="banner.svg" alt="Abdul Hayee - Software Engineer in Manchester, UK" width="100%" />
+<p align="center">
+  <a href="https://abdulhayeedev.com"><img src="banner.gif" alt="Abdul Hayee, software engineer: You bring the idea. I take it from sketch to live site." width="100%"></a>
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdul-hayee1"><img src="https://img.shields.io/badge/LinkedIn-abdul--hayee1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://abdulhayee.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-visit-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Manchester,_UK-f59e0b?style=for-the-badge" alt="Manchester, UK" />
+  <a href="https://abdulhayeedev.com"><img src="https://img.shields.io/badge/-abdulhayeedev.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00ff41" alt="Portfolio"></a>
+  <a href="https://abdulhayeedev.com/mcp"><img src="https://img.shields.io/badge/-connect%20your%20agent-0d1117?style=for-the-badge&logo=anthropic&logoColor=00ff41" alt="Connect your agent"></a>
+  <a href="https://www.linkedin.com/in/abdul-hayee1"><img src="https://img.shields.io/badge/-in%2Fabdul--hayee1-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff41" alt="LinkedIn"></a>
+  <a href="https://wa.me/447310679346"><img src="https://img.shields.io/badge/-WhatsApp-0d1117?style=for-the-badge&logo=whatsapp&logoColor=00ff41" alt="WhatsApp"></a>
+  <a href="https://abdulhayeedev.com/Abdul_Hayee_CV.pdf"><img src="https://img.shields.io/badge/-CV-0d1117?style=for-the-badge&logo=readme&logoColor=00ff41" alt="CV"></a>
+  <a href="mailto:inputabdul@gmail.com"><img src="https://img.shields.io/badge/-inputabdul%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff41" alt="Email"></a>
 </p>
 
-## About
+---
 
-I build online stores, WordPress/WooCommerce plugins and small AI tools. Most of my work is practical: things that run in production and that people actually use.
+Software engineer in Manchester, working remotely worldwide. 6+ years shipping: online stores first, then WordPress themes and plugins, React web apps, POS systems and now AI agents. I take a project from the first sketch to a live site, and I keep it fast, tested and easy to hand over.
 
-- Built and maintained a WooCommerce store with **50,000+ products**, including a custom theme and plugins
-- Wrote an AI chatbot plugin for WordPress
-- Built React / TanStack client sites and POS systems
-- Currently learning more about AI agents and RAG
+**This README speaks MCP.** Point your agent at `https://abdulhayeedev.com/api/mcp` and let it read my CV instead of you: `get_cv`, `get_experience`, `get_projects`, `get_skills`, `search_profile`. Setup for Claude, ChatGPT and Cursor lives on the [connect page](https://abdulhayeedev.com/mcp).
 
-## Tech stack
+## Highlights
 
-<p>
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-</p>
+- A WooCommerce store with 50,000+ products, built and run end to end
+- A WordPress AI chatbot plugin
+- React and TanStack client sites, plus POS systems for restaurants and clubs
+- 38 projects shipped, sorted by stack on my [portfolio](https://abdulhayeedev.com/work)
+- A personal MCP server with 12 tools, open source at [abdul-mcp](https://github.com/abdulhayeedev/abdul-mcp)
 
-## Ask my profile
+## Stack
 
-I run a small MCP server, so Claude, ChatGPT or Cursor can answer questions about my experience, skills and projects directly.
+![WordPress](https://img.shields.io/badge/-WordPress-0d1117?style=flat-square&logo=wordpress&logoColor=00ff41)
+![WooCommerce](https://img.shields.io/badge/-WooCommerce-0d1117?style=flat-square&logo=woocommerce&logoColor=00ff41)
+![Shopify](https://img.shields.io/badge/-Shopify-0d1117?style=flat-square&logo=shopify&logoColor=00ff41)
+![PHP](https://img.shields.io/badge/-PHP-0d1117?style=flat-square&logo=php&logoColor=00ff41)
+![JavaScript](https://img.shields.io/badge/-JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=00ff41)
+![TypeScript](https://img.shields.io/badge/-TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=00ff41)
+![React](https://img.shields.io/badge/-React-0d1117?style=flat-square&logo=react&logoColor=00ff41)
+![Next.js](https://img.shields.io/badge/-Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=00ff41)
+![Python](https://img.shields.io/badge/-Python-0d1117?style=flat-square&logo=python&logoColor=00ff41)
+![Flask](https://img.shields.io/badge/-Flask-0d1117?style=flat-square&logo=flask&logoColor=00ff41)
+![Supabase](https://img.shields.io/badge/-Supabase-0d1117?style=flat-square&logo=supabase&logoColor=00ff41)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=00ff41)
+![Vercel](https://img.shields.io/badge/-Vercel-0d1117?style=flat-square&logo=vercel&logoColor=00ff41)
+![Git](https://img.shields.io/badge/-Git-0d1117?style=flat-square&logo=git&logoColor=00ff41)
 
-Add this URL as a custom connector:
+## Currently
 
-```
-https://abdulhayee.vercel.app/api/mcp
-```
-
-### How to connect
-
-| 01 · Claude | 02 · ChatGPT | 03 · Cursor or any client |
-| --- | --- | --- |
-| 1. Open Settings, then Connectors.<br>2. Click Add custom connector.<br>3. Name it `abdulhayee` and paste the URL above.<br>4. Ask: "What has Abdul built?" | 1. Open Settings, then Apps & Connectors.<br>2. Turn on developer mode and click Create.<br>3. Paste the URL and save.<br>4. Ask it to call `get_profile`. | 1. Add a streamable-HTTP MCP server.<br>2. Paste the URL above.<br>3. Run `tools/list` to see the five tools. |
-
-Tools: `get_profile`, `get_experience`, `get_skills`, `get_projects`, `get_links`. The source is at [abdulhayeedev/abdul-mcp](https://github.com/abdulhayeedev/abdul-mcp).
+Learning AI agents and RAG, and building e-commerce tools around them. Open to freelance and remote work: [say hello](https://abdulhayeedev.com/contact).
