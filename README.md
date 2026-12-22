@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://abdulhayeedev.com"><img src="banner-smooth2.webp" alt="Abdul Hayee, software engineer: You bring the idea. I take it from sketch to live site." width="100%"></a>
+  <a href="https://abdulhayeedev.com"><img src="banner-smooth3.webp" alt="Abdul Hayee, software engineer: You bring the idea. I take it from sketch to live site." width="100%"></a>
 </p>
 
 <p align="center">
